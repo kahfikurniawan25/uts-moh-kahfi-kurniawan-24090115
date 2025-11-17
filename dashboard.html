@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard - UTS Pemrograman Web</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="brand">
+    <div class="container">
+      <h1>Universitas Harkat Negeri</h1>
+      <p>Program Studi D-4 Teknik Informatika</p>
+    </div>
+  </header>
+
+  <div class="container dashboard-page">
+    <aside class="sidebar">
+      <nav>
+        <ul>
+          <li><a href="#">🏠 Home</a></li>
+          <li><a href="dashboard.html">📊 Dashboard</a></li>
+          <li><a href="products.html">📦 Products</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <div class="card">
+        <h2>Dashboard</h2>
+
+        <div id="summaryCards" class="cards"></div>
+
+        <div class="mt-2">
+          <button id="gotoProducts" class="btn">Lihat Data Produk</button>
+          <button id="logoutBtn" class="btn ghost">Logout</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
